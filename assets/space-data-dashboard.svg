@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Space data explorer</title>
+  <desc id="desc">Space analytics dashboard showing near-earth objects, satellite positions, launch activity, and orbital paths.</desc>
+  <rect width="1200" height="760" rx="28" fill="#202432"/>
+  <rect x="0" y="0" width="1200" height="74" rx="28" fill="#292e3d"/>
+  <path d="M0 50h1200v24H0z" fill="#292e3d"/>
+  <circle cx="42" cy="37" r="8" fill="#ee8469"/><circle cx="68" cy="37" r="8" fill="#e6c88b"/><circle cx="94" cy="37" r="8" fill="#8ba996"/>
+  <rect x="130" y="27" width="310" height="20" rx="10" fill="#3a3e4a"/>
+  <text x="68" y="126" fill="#f5f2ee" font-family="Arial,sans-serif" font-size="31" font-weight="700">Space Data Explorer</text>
+  <text x="69" y="156" fill="#9ba4b4" font-family="Arial,sans-serif" font-size="16">ORBITAL OBJECTS  /  LIVE TRACKING</text>
+  <rect x="970" y="105" width="170" height="42" rx="12" fill="#343a4a"/>
+  <circle cx="993" cy="126" r="5" fill="#82bd91"/><text x="1008" y="132" fill="#d3d7df" font-family="Arial,sans-serif" font-size="15">Data synced</text>
+  <g font-family="Arial,sans-serif">
+    <rect x="66" y="184" width="240" height="102" rx="17" fill="#2c3241"/>
+    <rect x="324" y="184" width="240" height="102" rx="17" fill="#2c3241"/>
+    <rect x="582" y="184" width="240" height="102" rx="17" fill="#2c3241"/>
+    <rect x="840" y="184" width="300" height="102" rx="17" fill="#2c3241"/>
+    <text x="90" y="218" fill="#a6afbd" font-size="14">TRACKED OBJECTS</text><text x="90" y="261" fill="#f4f1ec" font-size="29" font-weight="700">28,416</text>
+    <text x="348" y="218" fill="#a6afbd" font-size="14">NEAR-EARTH ASTEROIDS</text><text x="348" y="261" fill="#f4f1ec" font-size="29" font-weight="700">2,384</text>
+    <text x="606" y="218" fill="#a6afbd" font-size="14">UPCOMING LAUNCHES</text><text x="606" y="261" fill="#f4f1ec" font-size="29" font-weight="700">07</text>
+    <text x="864" y="218" fill="#a6afbd" font-size="14">OBJECTS THIS WEEK</text><text x="864" y="261" fill="#f4f1ec" font-size="29" font-weight="700">+126 <tspan fill="#89bf96" font-size="15">↗ 4.6%</tspan></text>
+  </g>
+  <rect x="66" y="310" width="690" height="370" rx="20" fill="#292e3d"/>
+  <text x="94" y="351" fill="#f1eee8" font-family="Arial,sans-serif" font-size="20" font-weight="700">Orbital activity</text>
+  <text x="94" y="379" fill="#9ba4b4" font-family="Arial,sans-serif" font-size="14">OBJECT POSITIONS &amp; ORBITAL PATHS</text>
+  <circle cx="406" cy="518" r="44" fill="#ebba73"/>
+  <circle cx="406" cy="518" r="69" fill="none" stroke="#8c7d9e" stroke-width="2" opacity=".8"/>
+  <ellipse cx="406" cy="518" rx="166" ry="88" fill="none" stroke="#7987b1" stroke-width="2" transform="rotate(-17 406 518)"/>
+  <ellipse cx="406" cy="518" rx="246" ry="133" fill="none" stroke="#5d9e9a" stroke-width="2" transform="rotate(16 406 518)"/>
+  <ellipse cx="406" cy="518" rx="292" ry="155" fill="none" stroke="#aa8793" stroke-width="2" transform="rotate(-31 406 518)"/>
+  <circle cx="406" cy="449" r="6" fill="#a6a9eb"/><circle cx="562" cy="471" r="6" fill="#86c7b1"/><circle cx="271" cy="454" r="6" fill="#e59083"/>
+  <circle cx="657" cy="576" r="6" fill="#d6b779"/><circle cx="161" cy="594" r="6" fill="#9daee0"/>
+  <g font-family="Arial,sans-serif" font-size="13" fill="#aab2bf">
+    <circle cx="105" cy="641" r="5" fill="#a6a9eb"/><text x="118" y="646">Satellites</text>
+    <circle cx="224" cy="641" r="5" fill="#e59083"/><text x="237" y="646">Near-earth objects</text>
+    <circle cx="386" cy="641" r="5" fill="#86c7b1"/><text x="399" y="646">Orbital paths</text>
+  </g>
+  <rect x="778" y="310" width="362" height="370" rx="20" fill="#292e3d"/>
+  <text x="806" y="351" fill="#f1eee8" font-family="Arial,sans-serif" font-size="20" font-weight="700">Upcoming launches</text>
+  <text x="806" y="379" fill="#9ba4b4" font-family="Arial,sans-serif" font-size="14">NEXT 30 DAYS</text>
+  <g font-family="Arial,sans-serif">
+    <rect x="802" y="403" width="314" height="68" rx="13" fill="#343a4a"/><circle cx="827" cy="437" r="8" fill="#e99b83"/><text x="847" y="432" fill="#edeae5" font-size="15" font-weight="700">Earth observation</text><text x="847" y="453" fill="#a6afbd" font-size="13">Cape Canaveral · 04 Jun</text>
+    <rect x="802" y="484" width="314" height="68" rx="13" fill="#343a4a"/><circle cx="827" cy="518" r="8" fill="#87bba0"/><text x="847" y="513" fill="#edeae5" font-size="15" font-weight="700">Communications</text><text x="847" y="534" fill="#a6afbd" font-size="13">Vandenberg · 12 Jun</text>
+    <rect x="802" y="565" width="314" height="68" rx="13" fill="#343a4a"/><circle cx="827" cy="599" r="8" fill="#d6b779"/><text x="847" y="594" fill="#edeae5" font-size="15" font-weight="700">ISS resupply</text><text x="847" y="615" fill="#a6afbd" font-size="13">Kennedy Space Center · 21 Jun</text>
+  </g>
+</svg>
